@@ -1,0 +1,6 @@
+bot.db
+bot.db-shm
+bot.db-wal
+.env
+__pycache__/
+*.pyc
